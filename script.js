@@ -9,14 +9,14 @@
    WhatsApp format: https://wa.me/<country code + number, digits only>
    -------------------------------------------------------------------------- */
 const SOCIAL_LINKS = Object.freeze({
-  facebook:  "https://www.facebook.com/share/14w1cSk95hN/?mibextid=wwXIfr",
-  instagram: "https://www.instagram.com/_ahmedayman_44?hvrq=ZHFlMGJvMjExNnB0&utm_source=qr",
-  tiktok:    "https://www.tiktok.com/@ahmedayman_web?_r=1&_t=ZS-9CCgjvB6mea",
-  youtube:   "https://www.youtube.com/@AhmedAyman-web",
-  linkedin:  "https://www.linkedin.com/in/ahmed-abbas20?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
-  github:    "https://github.com/AhmedArafat20",
-  whatsapp:  "https://wa.me/201000000000",
-  portfolio: "https://ahmed-ayman-kamal.vercel.app/"
+  facebook:  "https://www.facebook.com/share/1KW3uPAPVP/?mibextid=wwXIfr",
+  instagram: "https://www.instagram.com/ahmedayman_web?hvrq=ZHFlMGJvMjExNnB0&utm_source=qr",
+  tiktok:    "https://www.tiktok.com/@ahmedayman_web?_r=1&_t=ZS-9CDMdwxif6P",
+  youtube:   "https://youtube.com/@ahmedayman_web?si=_wBBiveL3zAm0-OE",
+  linkedin:  "https://www.linkedin.com/in/ahmedaymanweb?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+  github:    "https://github.com/ahmedaymanweb",
+  whatsapp:  "https://wa.me/message/EBEVDYFANYNXB1",
+  portfolio: "https://ahmedaymanweb.vercel.app/"
 });
 
 (function () {
