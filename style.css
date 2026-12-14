@@ -144,9 +144,10 @@ main.page {
 
 .cover {
   position: relative;
-  aspect-ratio: 21 / 9;
-  min-height: 170px;
-  max-height: min(340px, 48vh);
+  width: 100%;
+  height: clamp(160px, 38vw, 340px);
+  max-height: 48vh;
+  min-height: 130px;
   overflow: hidden;
   border-radius: var(--radius-cover);
   background: var(--cocoa);
@@ -639,7 +640,7 @@ main.page {
   }
 
   .cover {
-    min-height: 150px;
+    height: 150px;
     border-radius: 22px;
   }
 
