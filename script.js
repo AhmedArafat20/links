@@ -9,14 +9,15 @@
    WhatsApp format: https://wa.me/<country code + number, digits only>
    -------------------------------------------------------------------------- */
 const SOCIAL_LINKS = Object.freeze({
+  portfolio: "https://ahmedaymanweb.vercel.app/",
   facebook:  "https://www.facebook.com/share/1KW3uPAPVP/?mibextid=wwXIfr",
   instagram: "https://www.instagram.com/ahmedayman_web?hvrq=ZHFlMGJvMjExNnB0&utm_source=qr",
   tiktok:    "https://www.tiktok.com/@ahmedayman_web?_r=1&_t=ZS-9CDMdwxif6P",
   youtube:   "https://youtube.com/@ahmedayman_web?si=_wBBiveL3zAm0-OE",
   linkedin:  "https://www.linkedin.com/in/ahmedaymanweb?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
   github:    "https://github.com/ahmedaymanweb",
-  whatsapp:  "https://wa.me/message/EBEVDYFANYNXB1",
-  portfolio: "https://ahmedaymanweb.vercel.app/"
+  whatsapp:  "https://wa.me/message/EBEVDYFANYNXB1"
+  
 });
 
 (function () {
